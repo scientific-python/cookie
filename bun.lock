@@ -5,11 +5,11 @@
     "": {
       "name": "scientific-python-development-guide",
       "dependencies": {
-        "mystmd": "^1.10",
+        "mystmd": "^1.15",
       },
     },
   },
   "packages": {
-    "mystmd": ["mystmd@1.10.1", "", { "bin": { "myst": "dist/myst.cjs" } }, "sha512-nczabm7R8PmoqJVqKpaijTr1kxdwnY+hRoFC7b+NEUdxW5yZZ8n/CuJlMJKlHtG/pA4o3Ia2RP/0Ra3UPj6sFg=="],
+    "mystmd": ["mystmd@1.15.0", "", { "bin": { "myst": "dist/myst.cjs" } }, "sha512-Eh23aBarlXxamoyxuAmF5MWJPXcvO5q/fSiUlWEojpgZN7O3wBjANOu75z+8DbZoDQpLY8QVxLQK/bkKga1evA=="],
   }
 }
