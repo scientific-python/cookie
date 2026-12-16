@@ -453,4 +453,5 @@ it is free-threaded. 3.13.5 was rushed out to fix it.
 [meson-python]: https://meson-python.readthedocs.io
 [setuptools-rust]: https://setuptools-rust.readthedocs.io/en/latest/
 [maturin]: https://www.maturin.rs
+[enscons]: https://github.com/dholth/enscons
 [gha_wheels]: /guides/gha_wheels.md
