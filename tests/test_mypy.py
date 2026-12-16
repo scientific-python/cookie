@@ -39,7 +39,7 @@ def test_ty_fixture_pyproject(tmp_path: Path):
 
 
 def test_ty_fixture_file(tmp_path: Path):
-    tmp_path.joinpath("ty.toml").write_text('[rules]\nall = "warn"\n')
+    tmp_path.joinpath("ty.toml").write_text('[rules]\nall = "warn"\n', encoding="utf-8")
     toml = toml_loads("""
         [tool.ty.rules]
         all = "error"
@@ -60,7 +60,7 @@ def test_pyrefly_fixture_pyproject(tmp_path: Path):
 
 
 def test_pyrefly_fixture_file(tmp_path: Path):
-    tmp_path.joinpath("pyrefly.toml").write_text('preset = "all"\n')
+    tmp_path.joinpath("pyrefly.toml").write_text('preset = "all"\n', encoding="utf-8")
     toml = toml_loads("""
         [tool.pyrefly]
         preset = "strict"

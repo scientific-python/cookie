@@ -293,9 +293,9 @@ class MY108(MyPy):
         match ty:
             case None:
                 return None
-            case {"rules": {"blanket-ignore-comment": str(level)}}:
+            case {"rules": {"blanket-ignore-comment": str() as level}}:
                 return level != "ignore"
-            case {"rules": {"all": str(level)}}:
+            case {"rules": {"all": str() as level}}:
                 return level != "ignore"
             case _:
                 return False
