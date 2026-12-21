@@ -148,7 +148,7 @@ Here is the snippet to add the formatter to your `.pre-commit-config.yml`
 
 ```yaml
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: "v0.17.7"
+  rev: "v0.17.8"
   hooks:
     #  id: ruff-check would go here if using both
     - id: ruff-format
@@ -216,7 +216,7 @@ your code and your docs. Add `markdown` to the `ruff-format` hook's `types_or`:
 
 ```yaml
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: "v0.17.7"
+  rev: "v0.17.8"
   hooks:
     - id: ruff-format
       types_or: [python, pyi, jupyter, markdown, pyproject]
@@ -256,7 +256,7 @@ pre-commit hook.
 
 ```yaml
 - repo: https://github.com/astral-sh/ruff-pre-commit
-  rev: "v0.17.7"
+  rev: "v0.17.8"
   hooks:
     - id: ruff-check
       args: ["--fix", "--show-fixes"]
@@ -640,7 +640,7 @@ The pre-commit addition for type checking:
 :sync: mypy
 ```yaml
 - repo: https://github.com/pre-commit/mirrors-mypy
-  rev: "v2.4.1"
+  rev: "v2.5.0"
   hooks:
     - id: mypy
       files: src
@@ -672,7 +672,7 @@ with `additional_dependencies`, and pass extra flags via `args`.
 :sync: ty
 ```yaml
 - repo: https://github.com/astral-sh/ty-pre-commit
-  rev: "v1.4.0"
+  rev: "v1.5.0"
   hooks:
     - id: ty
 ```
@@ -990,7 +990,7 @@ following pre-commit config:
 
 ```yaml
 - repo: https://github.com/pre-commit/mirrors-clang-format
-  rev: "v23.1.5"
+  rev: "v23.1.8"
   hooks:
     - id: clang-format
       types_or: [c++, c, cuda]
@@ -1007,7 +1007,7 @@ If you have shell scripts, you can protect against common mistakes using
 
 ```yaml
 - repo: https://github.com/shellcheck-py/shellcheck-py
-  rev: "v0.11.0.1-1"
+  rev: "v0.12.0.1"
   hooks:
     - id: shellcheck
 ```
@@ -1019,7 +1019,7 @@ number of different file types. An example of usage:
 
 ```yaml
 - repo: https://github.com/rbubley/mirrors-prettier
-  rev: "v3.10.2"
+  rev: "v3.10.3"
   hooks:
     - id: prettier
       types_or: [yaml, markdown, html, css, scss, javascript, json]
