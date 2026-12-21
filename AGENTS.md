@@ -23,7 +23,7 @@ Important: tests run with `PYTHONWARNDEFAULTENCODING=1`.
 ### Cookie template validation
 
 The noxfile generates temporary projects for **all 10 backends** × **vcs
-on/off** × **3 docs engines** (sphinx/properdocs/zensical). These are slow.
+on/off** × **4 docs options** (sphinx/properdocs/zensical/none). These are slow.
 Session names include all three, like `tests(hatch, vcs, sphinx)`.
 
 - `nox -s "tests(hatch, vcs, sphinx)"` — run generated project tests

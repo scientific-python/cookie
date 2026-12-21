@@ -43,6 +43,7 @@ class Docs(enum.Enum):
     Sphinx = "sphinx"
     ProperDocs = "properdocs"
     Zensical = "zensical"
+    NoDocs = "none"
 
 
 DIR = Path(__file__).parent.resolve()

@@ -18,7 +18,7 @@
     "mesonpy",
     "maturin"
   ],
-  "docs": ["sphinx", "properdocs", "zensical"],
+  "docs": ["sphinx", "properdocs", "zensical", "none"],
   "vcs": true,
   "__year": "{% now 'utc', '%Y' %}",
   "__project_slug": "{{ cookiecutter.project_name | lower | replace('-', '_') | replace('.', '_') }}",
@@ -50,7 +50,8 @@
       "__prompt__": "Choose your documentation tool",
       "sphinx": "Sphinx",
       "properdocs": "ProperDocs (MkDocs fork)",
-      "zensical": "Zensical (alpha)"
+      "zensical": "Zensical (alpha)",
+      "none": "No documentation"
     },
     "vcs": "Use version control for versioning"
   }
