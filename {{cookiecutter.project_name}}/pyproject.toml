@@ -332,7 +332,9 @@ ignore = [
 
 [tool.pylint]
 py-version = "3.11"
+{%- if cookiecutter.vcs and cookiecutter.backend not in ['maturin', 'mesonpy', 'poetry', 'uv'] %}
 ignore-paths = [".*/_version.py"]
+{%- endif %}
 {%- if cookiecutter.__type == "compiled" %}
 extension-pkg-allow-list = ["{{ cookiecutter.__project_slug }}._core"]
 {%- endif %}
