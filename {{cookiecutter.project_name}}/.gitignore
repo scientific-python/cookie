@@ -164,9 +164,11 @@ cython_debug/
 #  and can be added to the global gitignore or merged into this file.  For a more nuclear
 #  option (not recommended) you can uncomment the following to ignore the entire idea folder.
 #.idea/
+{%- if cookiecutter.vcs and cookiecutter.backend not in ['maturin', 'mesonpy', 'poetry', 'uv'] %}
 
-# setuptools_scm
+# Generated version file
 src/*/_version.py
+{%- endif %}
 
 
 # Caches
