@@ -977,7 +977,6 @@ jupytext as part of your build.
 ::::
 
 [diátaxis]: https://diataxis.fr/
-[sphinx]: https://www.sphinx-doc.org/
 [myst]: https://myst-parser.readthedocs.io/
 [sphinx-autodoc2]: https://sphinx-autodoc2.readthedocs.io/
 [`sphinx.ext.napoleon`]: https://www.sphinx-doc.org/en/master/usage/extensions/napoleon.html
