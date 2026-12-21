@@ -1,7 +1,9 @@
 # {{ cookiecutter.project_name }}
 
 [![Actions Status][actions-badge]][actions-link]
+{%- if cookiecutter.docs != 'none' %}
 [![Documentation Status][rtd-badge]][rtd-link]
+{%- endif %}
 
 [![PyPI version][pypi-version]][pypi-link]
 [![Conda-Forge][conda-badge]][conda-link]
@@ -28,8 +30,10 @@
 [pypi-link]:                https://pypi.org/project/{{cookiecutter.project_name}}/
 [pypi-platforms]:           https://img.shields.io/pypi/pyversions/{{cookiecutter.project_name}}
 [pypi-version]:             https://img.shields.io/pypi/v/{{cookiecutter.project_name}}
+{%- if cookiecutter.docs != 'none' %}
 [rtd-badge]:                https://readthedocs.org/projects/{{cookiecutter.project_name}}/badge/?version=latest
 [rtd-link]:                 https://{{cookiecutter.project_name}}.readthedocs.io/en/latest/?badge=latest
+{%- endif %}
 {%- if cookiecutter.org | lower == "scikit-hep" %}
 [sk-badge]:                 https://scikit-hep.org/assets/images/Scikit--HEP-Project-blue.svg
 {%- endif %}

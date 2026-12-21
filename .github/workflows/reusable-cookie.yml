@@ -62,7 +62,7 @@ jobs:
         run: nox -s 'tests(flit, novcs)' -s 'tests(flit, vcs, properdocs)'
 
       - name: Test uv (zensical)
-        run: nox -s 'tests(uv, novcs, zensical)'
+        run: nox -s 'tests(uv, novcs, zensical)' -s 'tests(uv, vcs, none)'
 
       - name: Test pdm
         run: nox -s 'tests(pdm, novcs)' -s 'tests(pdm, vcs, sphinx)'

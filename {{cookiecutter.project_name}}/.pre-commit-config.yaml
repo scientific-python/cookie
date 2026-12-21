@@ -106,7 +106,9 @@ repos:
 {%- elif cookiecutter.__ci == "gitlab" %}
       - id: check-gitlab-ci
 {%- endif %}
+{%- if cookiecutter.docs != 'none' %}
       - id: check-readthedocs
+{%- endif %}
 
 {%- if cookiecutter.__ci == "github" %}
 

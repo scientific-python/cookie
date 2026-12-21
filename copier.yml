@@ -89,6 +89,7 @@ docs:
     "Sphinx": sphinx
     "ProperDocs (MkDocs fork)": properdocs
     "Zensical (alpha)": zensical
+    "No documentation": none
   # [[[end]]]
 
 # [[[cog print(cc.vcs.yaml()) ]]]

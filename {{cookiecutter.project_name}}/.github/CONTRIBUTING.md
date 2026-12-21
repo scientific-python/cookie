@@ -18,7 +18,9 @@ specific jobs:
 ```console
 $ nox -s lint  # Lint only
 $ nox -s tests  # Python tests
+{%- if cookiecutter.docs != 'none' %}
 $ nox -s docs  # Build and serve the docs
+{%- endif %}
 $ nox -s build  # Make an SDist and wheel
 ```
 
@@ -61,6 +63,7 @@ Use pytest-cov to generate coverage reports:
 ```bash
 uv run pytest --cov={{ cookiecutter.project_name }}
 ```
+{%- if cookiecutter.docs != 'none' %}
 
 # Building docs
 
@@ -75,3 +78,4 @@ You can build the docs only with:
 ```bash
 nox -s docs --non-interactive
 ```
+{%- endif %}

@@ -19,7 +19,7 @@ templates for Python packages?
 - Ten different backends to choose from for building packages.
 - Optional VCS versioning for most backends.
 - Selection for your preferred documentation engine (Sphinx, ProperDocs, or
-  Zensical).
+  Zensical), or no documentation.
 - Template generation tested in GitHub Actions using nox.
 - Supports generation with [copier][], [cookiecutter][], and [cruft][].
 - Supports GitHub Actions if targeting a `github.com` url (the default), and
