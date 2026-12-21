@@ -30,14 +30,14 @@ repos:
       - id: rst-inline-touching-normal
 
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: "v3.10.2"
+    rev: "v3.10.3"
     hooks:
       - id: prettier
         types_or: [yaml, markdown, html, css, scss, javascript, json]
         args: [--prose-wrap=always]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: "v0.17.7"
+    rev: "v0.17.8"
     hooks:
       - id: ruff-check
         args: ["--fix"]
@@ -47,7 +47,7 @@ repos:
 {%- if cookiecutter.backend in ["pybind11", "skbuild", "mesonpy"] %}
 
   - repo: https://github.com/pre-commit/mirrors-clang-format
-    rev: "v23.1.5"
+    rev: "v23.1.8"
     hooks:
       - id: clang-format
         types_or: [c++, c, cuda]
@@ -55,7 +55,7 @@ repos:
 {%- endif %}
 
   - repo: https://github.com/pre-commit/mirrors-mypy
-    rev: "v2.4.1"
+    rev: "v2.5.0"
     hooks:
       - id: mypy
         files: src|tests|noxfile.py
@@ -70,7 +70,7 @@ repos:
       - id: codespell
 
   - repo: https://github.com/shellcheck-py/shellcheck-py
-    rev: "v0.11.0.1-1"
+    rev: "v0.12.0.1"
     hooks:
       - id: shellcheck
 
