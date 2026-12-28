@@ -59,7 +59,7 @@ repos:
         types_or: [yaml, html, css, scss, javascript, json]
 
   - repo: https://github.com/rvben/rumdl-pre-commit
-    rev: "v0.4.3"
+    rev: "v0.4.4"
     hooks:
       - id: rumdl
         args: [--no-exclude] # Disable all exclude patterns
