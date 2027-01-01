@@ -132,7 +132,7 @@ import importlib.metadata
 from typing import Any
 
 project = "package"
-copyright = "2026, My Name"
+copyright = "2027, My Name"
 author = "My Name"
 version = release = importlib.metadata.version("package")
 
@@ -517,7 +517,7 @@ with code_fence("toml"):
 site_name = "package"
 site_description = "A great package."
 site_author = "My Name"
-copyright = "&copy; 2026 My Name"
+copyright = "&copy; 2027 My Name"
 repo_url = "https://github.com/org/package"
 docs_dir = "docs"
 
